@@ -1,0 +1,266 @@
+/* Общие стили страницы */
+html, body {
+    margin: 0;
+    font-family: Calibri, sans-serif;
+    font-size: 10pt;
+}
+
+main {
+    min-height: 83vh;
+}
+
+.container {
+    font-size: 1.4rem;
+    margin-left: 35px;
+    margin-right: 35px;
+    overflow: auto;
+}
+
+/* Панель навигации и ссылки */
+.navbar {
+    text-align: left;
+    font-size: 1.4rem;
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+    padding-left: 4.5rem;
+    border-bottom: solid 1px black;
+}
+
+a {
+    font-size: 1.4rem;
+    padding: 0.5rem 1.5rem;
+    font-weight: bolder;
+    text-decoration: none;
+}
+
+a:hover {
+    border-bottom: solid 6px black;
+}
+
+.a-link {
+    padding: 0;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+.active {
+    background-color: blueviolet;
+    color: floralwhite;
+}
+
+/* Заголовки и абзацы */
+h2 {
+    font-size: 1.6rem;
+    text-align: left;
+    margin: 12pt 0 0 0;
+    color: rgb(118, 171, 238);
+}
+
+p {
+    margin: 0 0 8pt 0;
+    text-align: justify;
+    font-size: 1.4rem;
+}
+
+.py-3 {
+    padding-top: 15px;
+    padding-bottom: 15px;
+}
+
+.bg-black {
+    background-color: black;
+}
+
+.text-center {
+    text-align: center;
+}
+
+.text-right {
+    text-align: right;
+}
+
+.text-gray {
+    color: gray;
+}
+
+/* Общие стили таблиц */
+.container table {
+    border-collapse: collapse;
+    margin: 12pt 0;
+}
+
+.container th, .container td {
+    border: solid 1px #465369;
+    padding: 3pt 6pt;
+}
+
+.container th {
+    color: white;
+    background-color: #395a84;
+}
+
+.container tbody tr:nth-child(odd) {
+    background-color: #e2ebf5;
+}
+
+.container img {
+    max-width: 100%;
+}
+
+#page01 .h1 {
+    font-family: "Calibri Light", Calibri, sans-serif;
+    font-size: 1.8rem;
+    margin-top: 1.2rem;
+    color: #76abEE;
+}
+
+#page01 p {
+    text-indent: 1.27cm;
+}
+
+#page01 p:first-of-type, #page01 p:last-of-type {
+    font-family: Tahoma, sans-serif;
+    font-size: 1.6rem;
+}
+
+#page1-table1 {
+    width: 4.83cm;
+}
+
+#page1-table1 th, #page1-table1 td {
+    border: solid 1px black;
+    padding: 0 0.19cm;
+}
+
+#page1-table1 th {
+    background-color: #7fa5f9;
+    color: black;
+}
+
+#page1-table1 tr:nth-child(odd) td {
+    background-color: #3b4659;
+    color: floralwhite;
+}
+
+.kemerovo > p {
+    text-indent: 35.45pt;
+    font-size: 11pt;
+    margin-bottom: 0;
+    text-align: left;
+}
+
+.kemerovo p:last-of-type {
+    font-size: 16pt;
+}
+
+.kemerovo h3, .chukotka h3 {
+    font-size: 11pt;
+}
+
+.chukotka li {
+    font-size: 11pt;
+}
+
+.bg-light-green {
+    background-color: #D6E3BC;
+}
+
+.bg-light-blue {
+    background-color: #C6D9F1;
+}
+
+#page2-table1, #page2-table2 {
+    background-color: white;
+}
+
+#page2-table1 th {
+    background-color: #8064a2;
+    border-color: #8064a2;
+}
+
+#page2-table1 td {
+    border-color: #b2a1c7;
+}
+
+#page2-table1 tbody tr:nth-child(odd) {
+    background-color: #e5dfec;
+}
+
+#page2-table2 th {
+    background-color: black;
+    border-color: black;
+}
+
+#page2-table2 td {
+    border-color: #666666;
+}
+
+#page2-table2 tbody tr:nth-child(odd) {
+    background-color: #cccccc;
+}
+
+.page3-h2 {
+    font-family: Cambria, sans-serif;
+    font-size: 1.3rem;
+    color: #4F81BD;
+}
+
+.chukotka ul {
+    list-style-image: url(/images/marker1.png);
+}
+
+.chukotka ul:last-of-type {
+    list-style-image: url(/images/marker2.png);
+}
+
+.cell-layout {
+    width: 100%;
+    max-width: 16.5cm;
+}
+
+.container .cell-layout td {
+    width: 100px;
+    padding: 0;
+    height: 0.85cm;
+    background-color: white;
+    border: solid 1px black;
+}
+
+#page1-table2 {
+    float: left;
+    margin: 0 9pt 8pt 0;
+    color: #2f5496;
+}
+#page1-table2 th {
+    background-color: white;
+    color: #2f5496;
+}
+#page1-table2 th, #page1-table2 td {
+    border-color: #8eaadb;
+}
+#page1-table2 td:first-child {
+    font-weight: bold;
+}
+#page1-table2 tbody tr:nth-child(odd) {
+    background-color: #d9e2f3;
+}
+#page4-table1 {
+    background-color: #e5dfec;
+}
+#page4-table1 th, #page4-table1 td {
+    border-color: white;
+}
+#page4-table1 tbody tr:nth-child(odd) {
+    background-color: #ccc0d9;
+}
+#page4-table1 th, #page4-table1 td:first-child {
+    background-color: #8064a2;
+    color: white;
+    font-weight: bold;
+}
+#page4-table2 td {
+    border: solid 0;
+}
+#page4-table2 tbody tr:nth-child(odd) {
+    background-color: transparent;
+}
